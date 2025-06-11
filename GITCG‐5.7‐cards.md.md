@@ -71,6 +71,7 @@ After using technique card: if possible, Mavuika gain 1 nightsoul
 When battle begins, create 6 bullets and place them randomly into your deck
 
 > Bullet: 3 Anemo (or the element type it converted to)
+>
 > When drown: if your active character's element type is cryo, hydro, pyro or electro: convert itself to your active character's element type 
 >
 > When played or discarded: deal 1 anemo DMG _"to your opponent's active character first"_ (or the element type it converted to), create 1 bullet and place it randomly into your deck
@@ -90,3 +91,37 @@ Deals 1 anemo DMG, deals 1 piercing DMG to all opposing characters on standby, d
 
 ### Talent: 1 anemo
 Creates 1 bullet into your hand.
+
+## Citlali
+After you select or deal elemental reaction DMG: if possible, gains 1 nightsoul.
+
+### A: 1 cryo 2 black
+Deals 1 cryo DMG
+
+### E: 3 cryo
+Deals 2 cryo DMG.
+
+Attaches nightsoul blessing with 1 nightsoul, creates 1 shield (can stack), creates Itzpapa.
+
+Can't use again when Citlali has nightsoul blessing
+
+> nightsoul blessing
+> 
+> Duration (rounds): 2
+> 
+> Won't be removed when nightsoul stack is 0.
+
+> Itzpapa
+> 
+> When your character takes DMG: Citlali consumes 1 nightsoul, creates 1 shield
+>
+> When citlali gains nightsoul: if Citlali has 2 stacks of nightsoul, deal 1 cryo DMG _"to your opponent's active character first"_
+>
+> Duration (rounds): 2
+
+### Q: 3 cryo 2 energy
+Deals 2 cryo DMG, deals 1 piercing DMG to all opposing characters on standby, gain 2 nightsoul if possible
+
+### Talent: 1 cryo
+Once a round: when your opposing characters take freeze or melt DMG: Citlali gains 1 nightsoul, for the next 2 instances, you deal +1 pyro or hydro DMG
+
