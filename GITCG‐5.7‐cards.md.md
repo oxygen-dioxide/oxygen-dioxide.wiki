@@ -1,5 +1,11 @@
 This is English translation of https://www.bilibili.com/video/av114659638120648/
 
+## Terms
+### to your opponent's active character first
+Chinese: 优先对敌方出战角色
+
+This seems to be a new mechanism and need more testing.
+
 ## Mavuika
 Can't get energy. 
 
@@ -16,7 +22,7 @@ After Mavuika E or Q: Create Ring of Searing
 Deals 2 physical DMG
 
 ### E: 3 pyro
-Gains 2 stacks of nightsoul, select from 3 motorcycles.
+Gains 2 stacks of nightsoul, select 1 from 3 motorcycles.
 
 > Motorcycle-sailing: Technique, 2 black, Can only be attached to Mavuika
 >
@@ -56,4 +62,31 @@ Consume all Fighting Spirit, deal pyro DMG equal to your Fighting Spirit stack. 
 >
 > Your character's A deals +1 DMG
 
+### Talent: 1 pyro
+Selects 1 from 3 motorcycles
 
+After using technique card: if possible, Mavuika gain 1 nightsoul
+
+## Chasca
+When battle begins, create 6 bullets and place them randomly into your deck
+
+> Bullet: 3 Anemo (or the element type it converted to)
+> When drown: if your active character's element type is cryo, hydro, pyro or electro: convert itself to your active character's element type 
+>
+> When played or discarded: deal 1 anemo DMG _"to your opponent's active character first"_ (or the element type it converted to), create 1 bullet and place it randomly into your deck
+
+### A: 1 anemo 2 black
+Deals 2 physical DMG
+
+### E: 3 anemo
+Deals 1 anemo DMG, draws 1 card, draws 1 card after you switch character (usage: 2), attaches technique, gains 2 nightsoul
+
+> Technique
+>> Technique: 2 anemo
+>> Consumes 1 nightsoul, deals 1 anemo DMG, discards 3 cards with highest cost
+
+### Q: 3 anemo, 2 energy
+Deals 1 anemo DMG, deals 1 piercing DMG to all opposing characters on standby, draws 3 cards.
+
+### Talent: 1 anemo
+Creates 1 bullet into your hand.
